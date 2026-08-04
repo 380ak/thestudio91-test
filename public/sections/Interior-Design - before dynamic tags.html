@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" oncontextmenu="return false;">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interior Design | The Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/NewMainStyles.css">
+  <link rel="stylesheet" href="/test/style.css">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="description" content="Based on Oman Muscat, The Studio is a professional design studio offering interior design, graphic design, and photography services. We create unique, functional designs that exceed client expectations.">
+  <meta name="keywords" content="Interior Design Studio, Interior Design, Interior Design Studio in Kitchener, Interior Design Studio in Waterloo, Interior Design Studio in Cambridge">
+  <meta name="author" content="Isam Z.">
+  <meta name="robots" content="index, follow">
+  <meta name="googlebot" content="index, follow">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/logo-mini2.png">
+  <link rel="icon" type="image/x-icon" href="https://the-studio91.com/assets/logo-mini2.ico"><!-- For older browsers -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/Social-ICONS-02.png">
+  <meta name="theme-color" content="#d3a045">
+  <meta property="og:title" content="The Studio | You Imagine We Create">
+  <meta property="og:description" content="Based on Oman Muscat, The Studio is a professional design studio offering interior design, graphic design, and photography services. We create unique, functional designs that exceed client expectations.">
+  <meta property="og:image" content="https://the-studio91.com/assets/logo-Social.png">
+  <meta property="og:url" content="https://the-studio91.com/sections/Interior-Design.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://the-studio91.com/assets/summary_large_image.png">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://the-studio91.com/">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta name="twitter:title" content="The Studio | You Imagine We Create">
+  <meta name="twitter:description" content="Based on Oman Muscat, The Studio is a professional design studio offering interior design, graphic design, and photography services. We create unique, functional designs that exceed client expectations.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <base href="/">
+
+  </head>
+  <body>
+      <header id="header">
+          <div class="inner-header">
+              <div class="hamburger" id="hamburger">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+              </div>
+              <img id="mobile-search-icon" src="/assets/icons/search-icon.png" alt="Search" class="search-icon-mobile">
+  
+              <div class="logo">
+                  <a href="https://the-studio91.com/index.html">
+                      <img src="/assets/logo.png" alt="The Studio 91 Logo">
+                  </a>
+              </div>
+              <nav id="nav-menu">
+                  <a href="index.html">Home</a>
+                  <a href="/sections/Graphic-Design.html">Graphic Design</a>
+                  <a href="/sections/Interior-Design.html" class="active">Interior Design</a>
+                  <a href="/sections/Photography.html">Photography</a>
+                  <a href="/sections/Contact-Us.html">Contact Us</a>
+                  <img id="search-icon" src="/assets/icons/search-icon.png" alt="Search" class="search-icon">
+  
+              </nav>
+          </div>
+          
+          <nav id="mobile-nav" class="mobile-nav">
+              <a href="index.html">Home</a>
+              <a href="/sections/About-Us.html">About Us</a>
+  
+              <a href="/sections/Graphic-Design.html">Graphic Design</a>
+              <a href="/sections/Interior-Design.html" class="active">Interior Design</a>
+              <a href="/sections/Photography.html">Photography</a>
+              <a href="/sections/Contact-Us.html">Contact Us</a>
+  
+  
+          </nav>
+      </header>
+      <div id="search-overlay" class="hidden">
+          <div class="overlay-content">
+              <input id="search-box" type="text" placeholder="Search our Portfolio...">
+              <div id="search-results"></div>
+          </div>
+      </div>
+      
+  
+      <section id="grid-section">
+          <h2 style="text-align: center; color: var(--color-accent);">Projects</h2>
+          <div id="backArrow" class="back-arrow">
+            <span>&#8592; Back</span>
+          </div>
+          <div class="grid-content" id="grid-content">
+              <!-- Projects will be dynamically loaded here -->
+          </div>
+          <button class="show-more-btn" id="showMoreBtn">Show More</button>
+      </section>
+      
+      <section id="album-section">
+        <div id="album-section-div">
+          <div class="album-header">
+            <h1>    </h1>
+            <h2>    </h2>
+            <div id="backArrow" class="back-arrow">
+              <span>&#8592; Back</span>
+            </div>
+          </div>
+      
+          <div class="carousel">
+            <div class="arrow-left" onclick="prevImage()">&#10094;</div> 
+            <img id="main-image" src="/imgs/1.jpg" alt="Main Project Image">
+            <div class="arrow-right" onclick="nextImage()">&#10095;</div> 
+          </div>
+      
+          <div class="thumbnail-list" id="thumbnails">    </div>
+      
+          <div class="project-info">
+            <h3>  </h3>
+            <p>   </p>
+          </div>
+      
+          <div class="project-navigation">
+            <a >
+              <img  alt="Previous Project">
+              <div>PREVIOUS PROJECT</div>
+            </a>
+            <a >
+              <img  alt="Next Project">
+              <div>NEXT PROJECT</div>
+            </a>
+          </div>
+        </div>
+      </section>
+      <script src="script-grid.js"></script>
+  
+    
+      <footer class="footer">
+          <p><a href="https://wa.me/962781154765" class="contact-link">Interested in our design services? Contact our design team</a></p>
+          <p> &copy; 2024 The Studio 91</p>
+          <p class="social-links">
+              Follow us on: <a href="https://www.facebook.com/YourPage" class="social-link">Facebook</a> | <a href="https://www.instagram.com/YourPage" class="social-link">Instagram</a>
+          </p>
+      </footer>
+      
+      <button id="scrollToTop" class="scroll-to-top" title="Go to top">
+        <img src="assets/icons/go-top-arrow.svg" alt="Go to top" class="arrow-icon">
+    </button>
+
+
+    
+  <script src="main.js"></script>
+  </body>
+  </html>
+

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" oncontextmenu="return false;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/test/style.css">
+
+    <base href="/">
+</head>
+<body>
+
+<header>
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <div class="logo">
+        <a href="index.html">
+            <img src="assets/logo.png" alt="The Studio">
+        </a>
+    </div>
+
+    <nav id="nav-menu">
+        <a href="/index.html">Home</a>
+        <a href="/sections/About-Us.html" >About Us</a>
+        <a href="/sections/Graphic-Design.html">Graphic Design</a>
+        <a href="/sections/Interior-Design.html" class="active">Interior Design</a>
+        <a href="/sections/Photography.html">Photography</a>
+        <a href="/sections/Contact-Us.html">Contact Us</a>
+    </nav>
+</header>
+
+
+
+<section id="grid-section" style="display: none;">
+    <h2 style="text-align: center; color: var(--color-accent);">Projects</h2>
+    <div id="backArrow" class="back-arrow">
+      <span>&#8592; Back</span>
+    </div>
+    <div class="grid-content" id="grid-content">
+        <!-- Projects will be dynamically loaded here -->
+    </div>
+    <button class="show-more-btn" id="showMoreBtn">Show More</button>
+</section>
+
+<section id="album-section" style="display: none;">
+  <div id="album-section">
+    <div class="album-header">
+      <h1>    </h1>
+      <h2>    </h2>
+      <div id="backArrow" class="back-arrow">
+        <span>&#8592; Back</span>
+      </div>
+    </div>
+
+    <div class="carousel">
+      <div class="arrow-left" onclick="prevImage()">&#10094;</div> 
+      <img id="main-image" src="/imgs/1.jpg" alt="Main Project Image">
+      <div class="arrow-right" onclick="nextImage()">&#10095;</div> 
+    </div>
+
+    <div class="thumbnail-list" id="thumbnails">    </div>
+
+    <div class="project-info">
+      <h3>  </h3>
+      <p>   </p>
+    </div>
+
+    <div class="project-navigation">
+      <a >
+        <img  alt="Previous Project">
+        <div>PREVIOUS PROJECT</div>
+      </a>
+      <a >
+        <img  alt="Next Project">
+        <div>NEXT PROJECT</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+
+<footer class="footer">
+  <p><a href="https://wa.me/962781154765" class="contact-link">Interested in our design services? <span style="color: white;">Contact our design team</span></a></p>
+  <p>All rights reserved &copy; 2024 The Studio 91</p>
+  <p class="social-links">Follow us on: <a href="https://www.instagram.com/the_studio91" class="social-link">Facebook</a> | <a href="https://www.instagram.com/the_studio91" class="social-link">Instagram</a></p>
+</footer>
+
+
+
+  <button id="scrollToTop" class="scroll-to-top" title="Go to top">
+      <img src="assets/icons/go-top-arrow.svg" alt="Go to top" class="arrow-icon">
+  </button>
+  <script>        
+      // Get the button
+      const scrollToTopBtn = document.getElementById('scrollToTop');
+
+      // Show the button with a smooth appearance when scrolling down 30% from the top
+      window.onscroll = function() {
+          const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
+          const threshold = totalHeight * 0.3; 
+
+          if (document.body.scrollTop > threshold || document.documentElement.scrollTop > threshold) {
+              scrollToTopBtn.classList.add("show"); // Add class to show with animation
+          } else {
+              scrollToTopBtn.classList.remove("show"); // Remove class to hide smoothly
+          }
+      };
+
+      // Scroll to the top of the page when the button is clicked
+      scrollToTopBtn.onclick = function() {
+          window.scrollTo({
+              top: 0,
+              behavior: 'smooth' // Smooth scrolling
+          });
+      };
+  </script>
+
+  <script>
+  function toggleMenu() {
+      const nav = document.getElementById('nav-menu');
+      nav.classList.toggle('active');
+      const links = nav.querySelectorAll('a');
+      links.forEach(link => link.classList.remove('active'));
+      const homeLink = nav.querySelector('a[href="index.html"]');
+      if (homeLink) homeLink.classList.add('active');
+  }
+</script>
+<script src="script-grid.js"></script>
+</body>
+</html>
+

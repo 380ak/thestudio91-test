@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" oncontextmenu="return false;">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Graphic Design | The Studio</title>
+
+  <link rel="stylesheet" href="/css/not-sorted-styles.css">
+  <link rel="stylesheet" href="/css/styles-of-clients-bar.css">
+  <link rel="stylesheet" href="/css/styles-of-footer.css">
+  <link rel="stylesheet" href="/css/styles-of-scroll-to-top.css">
+  <link rel="stylesheet" href="/css/styles-of-search-tool.css">                                   
+  <link rel="stylesheet" href="/css/styles-of-header-hamburger.css">
+  <link rel="stylesheet" href="/css/styles-of-grid-and-album.css">
+
+  <base href="/">
+
+
+
+
+
+
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <!-- Default Meta Tags -->
+  <meta name="keywords" content="Graphic Design Studio, Graphic Design, Graphic Design Studio in Kitchener, Graphic Design Studio in Waterloo, Graphic Design Studio in Cambridge">
+  <meta name="author" content="Isam Z.">
+  <meta name="robots" content="index, follow">
+  <meta name="googlebot" content="index, follow">
+  <!-- Canonical Link -->
+  <link rel="canonical" href="https://the-studio91.com/sections/Graphic-Design.html">
+  <!-- Twitter & OG Tags for Social Sharing -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://the-studio91.com/assets/summary_large_image.png">
+  <meta property="og:url" content="https://the-studio91.com/sections/Graphic-Design.html">
+  <meta property="og:image" content="https://the-studio91.com/assets/logo-Social.png">
+  <meta property="og:description" content="Based in Oman Muscat, The Studio offers professional graphic design services. We create unique, functional designs that exceed client expectations.">
+  <meta property="og:title" content="The Studio | Graphic Design">
+  <meta name="twitter:title" content="The Studio | Graphic Design">
+  <meta name="description" content="Based in Oman Muscat, The Studio offers professional graphic design services. We create unique, functional designs that exceed client expectations.">
+  <meta name="twitter:description" content="Based in Oman Muscat, The Studio offers professional graphic design services. We create unique, functional designs that exceed client expectations.">
+  <meta property="og:type" content="website">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <!-- icons Low+Normal+app icon in iphone -->
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/logo-mini2.png">
+  <link rel="icon" type="image/x-icon" href="https://the-studio91.com/assets/logo-mini2.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/Social-ICONS-02.png">
+  <!-- my best tags -->
+  <meta name="theme-color" content="#d3a045">
+</head>
+<body>
+  <header id="header">
+    <div class="inner-header">
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <img id="mobile-search-icon" src="/assets/icons/search-icon.png" alt="Search" class="search-icon-mobile">
+
+      <div class="logo">
+        <a href="https://the-studio91.com/index.html">
+          <img src="/assets/logo.png" alt="The Studio">
+        </a>
+      </div>
+      <nav id="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="/sections/About-Us.html" >About Us</a>
+        <a href="/sections/Graphic-Design.html" class="active">Graphic Design</a>
+        <a href="/sections/Interior-Design.html">Interior Design</a>
+        <a href="/sections/Photography.html">Photography</a>
+        <a href="/sections/Contact-Us.html">Contact Us</a>
+        <img id="search-icon" src="/assets/icons/search-icon.png" alt="Search" class="search-icon">
+      </nav>
+    </div>
+    
+    <nav id="mobile-nav" class="mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="/sections/About-Us.html">About Us</a>
+      <a href="/sections/Graphic-Design.html" class="active">Graphic Design</a>
+      <a href="/sections/Interior-Design.html">Interior Design</a>
+      <a href="/sections/Photography.html">Photography</a>
+      <a href="/sections/Contact-Us.html">Contact Us</a>
+    </nav>
+  </header>
+
+  <div id="search-overlay" class="hidden">
+    <div class="overlay-content">
+      <input id="search-box" type="text" placeholder="Search our Portfolio...">
+      <div id="search-results"></div>
+    </div>
+  </div>
+
+  <section id="grid-section">
+    <h2 style="text-align: center; color: var(--color-accent);">Projects</h2>
+    <div id="backArrow" class="back-arrow">
+      <span>&#8592; Back</span>
+    </div>
+    <div class="grid-content" id="grid-content">
+        <!-- Projects will be dynamically loaded here -->
+    </div>
+    <button class="show-more-btn" id="showMoreBtn">Show More</button>
+</section>
+  
+<section id="album-section">
+  <div id="album-section-div">
+    <div class="album-header">
+      <h1>    </h1>
+      <h2>    </h2>
+      <div id="backArrow" class="back-arrow">
+        <span>&#8592; Back</span>
+      </div>
+    </div>
+
+    <div class="carousel">
+      <div class="arrow-left" onclick="prevImage()">&#10094;</div> 
+      <img id="main-image" src="/imgs/1.jpg" alt="Main Project Image">
+      <div class="arrow-right" onclick="nextImage()">&#10095;</div> 
+    </div>
+
+    <div class="thumbnail-list" id="thumbnails">    </div>
+
+    <div class="project-info">
+      <h3>  </h3>
+      <p>   </p>
+    </div>
+
+    <div class="project-navigation">
+      <a >
+        <img  alt="Previous Project">
+        <div>PREVIOUS PROJECT</div>
+      </a>
+      <a >
+        <img  alt="Next Project">
+        <div>NEXT PROJECT</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section id="clients" class="clients">
+  <h2>Our Clients</h2>
+  <div class="logo-slider-wrapper">
+      <div class="logo-slider">
+          <div class="slider-track">
+              <img src="assets/clients/client1.png" alt="Client 1 Logo">
+              <img src="assets/clients/client2.png" alt="Client 2 Logo">
+              <img src="assets/clients/client3.png" alt="Client 3 Logo">
+              <img src="assets/clients/client4.png" alt="Client 4 Logo">
+              <img src="assets/clients/client5.png" alt="Client 5 Logo">
+              <img src="assets/clients/client6.png" alt="Client 6 Logo">
+              <img src="assets/clients/client7.png" alt="Client 7 Logo">
+              <img src="assets/clients/client8.png" alt="Client 8 Logo">
+              <img src="assets/clients/client9.png" alt="Client 9 Logo">
+              <img src="assets/clients/client10.png" alt="Client 10 Logo">
+              <img src="assets/clients/client11.png" alt="Client 11 Logo">
+              <img src="assets/clients/client12.png" alt="Client 12 Logo">
+              <img src="assets/clients/client13.png" alt="Client 13 Logo">
+              <img src="assets/clients/client14.png" alt="Client 14 Logo">
+              <img src="assets/clients/client15.png" alt="Client 15 Logo">
+              <img src="assets/clients/client16.png" alt="Client 16 Logo">
+              <img src="assets/clients/client17.png" alt="Client 17 Logo">
+              <img src="assets/clients/client18.png" alt="Client 18 Logo">
+              <img src="assets/clients/client19.png" alt="Client 19 Logo">
+              <img src="assets/clients/client20.png" alt="Client 20 Logo">
+              <!-- Repeat the logos to create the loop -->
+              <img src="assets/clients/client1.png" alt="Client 1 Logo">
+              <img src="assets/clients/client2.png" alt="Client 2 Logo">
+              <img src="assets/clients/client3.png" alt="Client 3 Logo">
+              <img src="assets/clients/client4.png" alt="Client 4 Logo">
+              <img src="assets/clients/client5.png" alt="Client 5 Logo">
+              <img src="assets/clients/client6.png" alt="Client 6 Logo">
+              <img src="assets/clients/client7.png" alt="Client 7 Logo">
+              <img src="assets/clients/client8.png" alt="Client 8 Logo">
+          </div>
+      </div>
+  </div>
+</section>
+
+
+
+
+<footer class="footer">
+    <p><a href="https://wa.me/962781154765" class="contact-link">Interested in our design services? <span style="color: white;">Contact our design team</span></a></p>
+    <p>All rights reserved &copy; 2024 The Studio 91</p>
+    <p class="social-links">Follow us on: <a href="https://www.instagram.com/the_studio91" class="social-link">Facebook</a> | <a href="https://www.instagram.com/the_studio91" class="social-link">Instagram</a></p>
+</footer>
+  
+<button id="scrollToTop" class="scroll-to-top" title="Go to top">
+  <img src="assets/icons/go-top-arrow.svg" alt="Go to top" class="arrow-icon">
+</button>
+
+
+  <!-- <script src="script-grid.js"></script> -->
+  <script src="/js/search.js"></script>
+  <script src="/js/hamburger.js"></script>
+  <script src="/js/dynamic-tags.js"></script>
+  <script src="/js/script-of-scroll-to-top.js"></script>
+  <script src="/js/graphic.js"></script>
+</body>
+</html>
